@@ -10,3 +10,5 @@
 ### Week 5(Sept 22 - Sept 28):
 - Completed the setting up of Github repository for this assignment.
 - Made an initial Readme file.
+- Readme File made.
+- Organised resources to start work.
