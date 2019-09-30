@@ -12,3 +12,9 @@
 - Made an initial Readme file.
 - Readme File made.
 - Organised resources to start work.
+
+### Week 6(Sept 28 - Oct 4)
+* read about Congestion Contol
+    - 
+    -
+    -
