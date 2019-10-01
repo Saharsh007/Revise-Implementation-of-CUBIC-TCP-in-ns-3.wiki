@@ -15,3 +15,4 @@
 
 ### Week 6(Sept 28 - Oct 4):
 - read about Congestion Contol
+- read about CUBIC TCP (https://en.m.wikipedia.org/wiki/CUBIC_TCP)
