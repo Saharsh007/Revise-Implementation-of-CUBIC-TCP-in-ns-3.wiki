@@ -13,6 +13,9 @@
 - Readme File made.
 - Organised resources to start work.
 
-### Week 6(Sept 28 - Oct 4):
+### Week 6(Sept 29 - Oct 4):
 - read about Congestion Contol
 - read about CUBIC TCP (https://en.m.wikipedia.org/wiki/CUBIC_TCP)
+
+### Week 7(Oct 5 - Oct 11):
+- read the [RFC 8312 - CUBIC for Fast Long-Distance Networks](https://tools.ietf.org/pdf/rfc8312.pdf)
