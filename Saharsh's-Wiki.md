@@ -18,4 +18,4 @@
 - read about CUBIC TCP (https://en.m.wikipedia.org/wiki/CUBIC_TCP)
 
 ### Week 7(Oct 5 - Oct 11):
-- read the [RFC 8312 - CUBIC for Fast Long-Distance Networks](https://tools.ietf.org/pdf/rfc8312.pdf)
+- read the [RFC 8312 - CUBIC for Fast Long-Distance Networks](https://tools.ietf.org/pdf/rfc8312.pdf)(till page 9 on Oct 6)
