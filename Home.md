@@ -1,8 +1,7 @@
 # Revise Implementation of CUBIC TCP in ns-3     
 
 ## Brief
-PIE algorithm is defined in RFC 8033 where guidelines are provided to use ECN with PIE. This project aims to understand the performance gain obtained by using ECN with PIE.  
-  
+
 ### Required experience
 * Knowledge of C
 * Knowledge of C++      
