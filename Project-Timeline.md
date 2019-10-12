@@ -1,5 +1,4 @@
-# This is Wiki for Assignment #3 in CO300
-### Revise implementation of CUBIC TCP in ns-3
+# Project Timeline
 
 ## Weekly update  :
 
@@ -8,7 +7,7 @@
 - Consulted the course instructor for the type of repo(private or public) + some other doubts.
 
 ### Week 5(Sept 22 - Sept 28):
-- Completed the setting up of Github repository for this assignment.
+- Completed the setting up of the Github repository for this assignment.
 - Made an initial Readme file.
 - Readme File made.
 - Organised resources to start work.
