@@ -1,6 +1,8 @@
 # Revise Implementation of CUBIC TCP in ns-3     
 
 ## Brief
+​CUBIC TCP is the default TCP in Linux since 2007. This project aims to revise the older implementation and
+make it work on the latest ns-3-dev.
 
 ### Required experience
 * Knowledge of C
