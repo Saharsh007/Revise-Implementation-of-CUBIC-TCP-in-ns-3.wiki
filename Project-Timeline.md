@@ -21,4 +21,4 @@
 - reading completed on Oct 11
 
 ### Week 8(Oct 12 - Oct 18):
-- understand the code of [tcp-cubic.cc](https://github.com/natale-p/ns-3-dev-git/blob/tcp-versions-updated/src/internet/model/tcp-cubic.cc) and [tcp-cubic.h](https://github.com/natale-p/ns-3-dev-git/blob/tcp-versions-updated/src/internet/model/tcp-cubic.h)
+- understand the code of [tcp-cubic.cc](https://gitlab.com/tomhenderson/ns-3-dev/blob/tcp-cubic/src/internet/model/tcp-cubic.cc) and [tcp-cubic.h](https://github.com/natale-p/ns-3-dev-git/blob/tcp-versions-updated/src/internet/model/tcp-cubic.h)
